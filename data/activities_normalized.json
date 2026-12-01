@@ -4152,11 +4152,24 @@
     "elevation_gain": 9.0,
     "id": "21171095987",
     "moving_time": 1337.0,
-    "name": "Night Run",
+    "name": "Night run",
     "raw_activity_type": "Run",
     "raw_type": "Run",
     "start_date_local": "2026-11-29T21:32:08Z",
     "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-11-30",
+    "distance": 5626.8,
+    "elevation_gain": 88.0,
+    "id": "21177617174",
+    "moving_time": 5119.0,
+    "name": "Afternoon Walk with Bekah",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-11-30T13:32:45Z",
+    "type": "Walk",
     "year": 2026
   }
 ]
