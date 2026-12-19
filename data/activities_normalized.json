@@ -4249,5 +4249,18 @@
     "start_date_local": "2026-12-15T10:40:55Z",
     "type": "Walk",
     "year": 2026
+  },
+  {
+    "date": "2026-12-19",
+    "distance": 5083.9,
+    "elevation_gain": 44.0,
+    "id": "21395995224",
+    "moving_time": 1897.0,
+    "name": "Parkrun",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-19T09:01:23Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
